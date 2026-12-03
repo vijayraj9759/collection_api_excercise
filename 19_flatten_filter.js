@@ -4,11 +4,6 @@ const numbers = [
   [7, 8, 9],
 ];
 
-const evenNumbers = numbers.flatMap((row) => {
-  return row.flatMap(number => {
-    if (number % 2 === 0) return [number];
-    return [];
-  })
-})
+const evenNumbers = numbers.flat().filter(n => n % 2 === 0)
 
 console.log(evenNumbers);
