@@ -6,4 +6,4 @@ const students = [
 
 const subjects = students.flatMap((student) => student.subjects);
 
-console.log(subjects);
+console.log(subjects);  
