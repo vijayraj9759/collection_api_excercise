@@ -1,7 +1,7 @@
-const usernames = ["alice", "bob", "charlie", "david"];
+const scores = ["alice", "bob", "charlie", "david"];
 
 const isEveryUsernameHas3char = () => {
-  return usernames.every((username) => username.length >= 3);
+  return scores.every((username) => username.length >= 3);
 }
 
 console.log(isEveryUsernameHas3char());
